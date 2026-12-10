@@ -1,0 +1,30 @@
+{
+  "name": "pixel-sprite-32",
+  "description": "True 1:1 32x32 chunky retro pixel-art item icon or prop on a transparent background.",
+  "model": "gemini-nano-banana-3",
+  "style_mode": "pixel",
+  "target_size": [32, 32],
+  "image_size": "1K",
+  "aspect_ratio": "1:1",
+  "background": "transparent",
+  "task": null,
+  "thinking_level": "MEDIUM",
+  "hex_palette": [],
+  "font_family": null,
+  "style_references": [],
+  "prompt_prefix": "Strict 16-bit retro pixel art sprite drawn on one uniform square pixel grid suitable for 32x32 scale, flat solid color per square pixel block, zero sub-pixel shading, zero gradients, zero mixels, zero anti-aliasing, crisp 1-pixel dark outer outline, readable silhouette, limited 16-color palette, upper-left lighting, native transparent RGBA background.",
+  "prompt_suffix": "Single centered object with generous transparent padding around all edges, no floor shadow, no text, no frame.",
+  "post_process": {
+    "rasterize": true,
+    "fit_inside": "32x32",
+    "fit_canvas": "32x32",
+    "align": "center",
+    "colors": 16,
+    "outline": "auto",
+    "outline_mode": "repair",
+    "despeckle": true,
+    "preview_scale": 8,
+    "binary_alpha_cutoff": 128,
+    "trim": "tightest"
+  }
+}

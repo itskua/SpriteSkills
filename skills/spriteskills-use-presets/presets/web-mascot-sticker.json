@@ -1,0 +1,22 @@
+{
+  "name": "web-mascot-sticker",
+  "description": "Clean high-DPI web mascot, emblem, or Discord/site sticker with native transparent background.",
+  "model": "gemini-nano-banana-3",
+  "style_mode": "detailed",
+  "target_size": [512, 512],
+  "image_size": "2K",
+  "aspect_ratio": "1:1",
+  "background": "transparent",
+  "task": null,
+  "thinking_level": "MEDIUM",
+  "hex_palette": [],
+  "font_family": null,
+  "style_references": [],
+  "prompt_prefix": "Expressive modern game community mascot sticker illustration, bold readable silhouette, clean cel-shaded lighting, saturated cohesive palette, native transparent RGBA background.",
+  "prompt_suffix": "Standalone subject centered cleanly with generous transparent margin, no background rectangle, no stray text.",
+  "post_process": {
+    "rasterize": false,
+    "binary_alpha_cutoff": null,
+    "trim": "tightest"
+  }
+}

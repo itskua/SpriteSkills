@@ -1,0 +1,22 @@
+{
+  "name": "hd-icon-transparent",
+  "description": "Detailed 2D game or web icon/badge with rich materials on a native transparent background.",
+  "model": "gemini-nano-banana-3",
+  "style_mode": "detailed",
+  "target_size": [512, 512],
+  "image_size": "2K",
+  "aspect_ratio": "1:1",
+  "background": "transparent",
+  "task": null,
+  "thinking_level": "MEDIUM",
+  "hex_palette": [],
+  "font_family": null,
+  "style_references": [],
+  "prompt_prefix": "Polished 2D hand-painted game icon illustration, crisp outer silhouette, rich specular highlights and tactile materials, clean studio upper-left lighting, native transparent RGBA background.",
+  "prompt_suffix": "Centered standalone icon with clean negative margin, no backdrop, no outer rectangular card, no text.",
+  "post_process": {
+    "rasterize": false,
+    "binary_alpha_cutoff": null,
+    "trim": "tightest"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "svg-ui-kit",
+  "description": "Layered SVG UI panel, badge, or banner with live editable text via Nano Banana 3 svg_layering.",
+  "model": "gemini-nano-banana-3",
+  "style_mode": "detailed",
+  "target_size": [1920, 1080],
+  "image_size": "2K",
+  "aspect_ratio": "16:9",
+  "background": "transparent",
+  "task": "svg_layering",
+  "thinking_level": "HIGH",
+  "hex_palette": [],
+  "font_family": "Inter",
+  "style_references": [],
+  "prompt_prefix": "Clean layered vector UI graphic with clearly separated background, frame, icon, and live editable text layers, sharp geometry, cohesive design tokens, and subtle scene-aware depth shadows.",
+  "prompt_suffix": "Ensure crisp legible typography and clean layer separation for downstream editing in code.",
+  "post_process": {
+    "rasterize": false,
+    "binary_alpha_cutoff": null,
+    "trim": "none"
+  }
+}

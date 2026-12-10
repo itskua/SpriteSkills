@@ -1,0 +1,26 @@
+{
+  "name": "dual-grid-tileset-32",
+  "description": "True 1:1 128x128 (4x4 32x32) top-down 15-piece dual-grid pixel-art tileset (pair with generate_dual_grid_template.py).",
+  "model": "gemini-nano-banana-3",
+  "style_mode": "pixel",
+  "target_size": [128, 128],
+  "image_size": "1K",
+  "aspect_ratio": "1:1",
+  "background": "transparent",
+  "task": null,
+  "thinking_level": "HIGH",
+  "hex_palette": [],
+  "font_family": null,
+  "style_references": [],
+  "prompt_prefix": "Top-down 4x4 15-piece dual-grid 16-bit pixel-art terrain tileset atlas strictly matching the exact silhouettes, rounded corners, and zero-gutter cell boundaries of the attached dual-grid template reference image. Flat crisp pixel colors, zero sub-pixel shading, uniform flat ambient lighting with zero brightness gradient across tile edges so cell (col 2, row 1) wraps seamlessly.",
+  "prompt_suffix": "Zero cell gutters, zero borders or grid lines, exact edge-to-edge terrain continuity across adjacent tiles, no labels, no characters, no props.",
+  "post_process": {
+    "rasterize": true,
+    "target_size": "128x128",
+    "trim": "none",
+    "colors": 16,
+    "despeckle": true,
+    "preview_scale": 4,
+    "binary_alpha_cutoff": 128
+  }
+}

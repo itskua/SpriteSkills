@@ -1,0 +1,28 @@
+{
+  "name": "pixel-character-64",
+  "description": "True 1:1 canonical ~64px pixel-art game character ready for turnarounds and animations.",
+  "model": "gemini-nano-banana-3",
+  "style_mode": "pixel",
+  "target_size": [64, 64],
+  "image_size": "1K",
+  "aspect_ratio": "1:1",
+  "background": "transparent",
+  "task": null,
+  "thinking_level": "MEDIUM",
+  "hex_palette": [],
+  "font_family": null,
+  "style_references": [],
+  "prompt_prefix": "Strict 16-bit retro pixel art game character sprite drawn on one uniform square pixel grid suitable for ~64px scale, flat solid color fills per square pixel block, zero sub-pixel shading, zero gradients, zero painterly noise, zero mixels, zero anti-aliasing, crisp continuous 1-pixel dark outer outline, readable silhouette, limited 16-20 color palette, consistent upper-left lighting, native transparent RGBA background.",
+  "prompt_suffix": "Full body from head to boots centered with generous transparent margin, neutral grounded stance, no pedestal, no cast floor shadow, no text.",
+  "post_process": {
+    "rasterize": true,
+    "fit_inside": "64x64",
+    "fit_canvas": "64x64",
+    "align": "bottom",
+    "colors": 20,
+    "despeckle": true,
+    "preview_scale": 8,
+    "binary_alpha_cutoff": 128,
+    "trim": "tightest"
+  }
+}
